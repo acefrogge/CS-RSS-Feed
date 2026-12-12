@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:19:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:41:42 +0000</lastBuildDate>
+    <item>
+      <title>The PGL Singapore Major Grand Finals</title>
+      <link>https://www.counter-strike.net/newsentry/687524885344290194?l=english</link>
+      <description><![CDATA[<img src="https://clan.fastly.steamstatic.com/images/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png"><br>Two teams remain and the Grand Finals of the PGL Singapore Major are set!<br><br>FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13:2, and booked their ticket to Championship Sunday by finishing off the series 13:9 on Dust II.  <br><br>On the other side of the bracket, Natus Vincere have been undefeated in the Playoffs, defeating FUT and G2 Esports 2-0 in the Quarters and Semis. In the Semifinals, Natus Vincere took Mirage 13:9 and punched their ticket to the Grand Finals on Dust II, comfortably winning 13:4.  <br><br>Natus Vincere are looking to win their third Major Counter-Strike Championship, while FURIA are trying to capture their first. Both teams have everything to play for in the best of five Grand Finals on Sunday, December 13th. The schedule for Championship Sunday is below: <br><br><ul class="cSK6EVcVDQVi2-u8iuoJJ bullets"><li class="_3hRXlwV68b7y5e5EjN2HQy"> G2 Esports vs. The One, Third Place Decider (December 13th, 14:30 SGT) <br></li><li class="_3hRXlwV68b7y5e5EjN2HQy"> Natus Vincere vs. FURIA, Grand Finals (December 13th, 18:00 SGT) <br></li></ul><br>Stickers are available in the Major Shop, with 50% of the proceeds going to the players, teams and tournament organizer, and revenue shared based on a team's initial seed and final placement.<br><br>Are Natus Vincere born to win their third Major Championship, or will FURIA be "Presente!"? Tune in Sunday to find out, and good luck to both teams!]]></description>
+      <author>support@steampowered.com (Valve Corporation)</author>
+      <guid isPermaLink="false">687524885344290194</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Playoffs at the PGL Singapore Major</title>
       <link>https://www.counter-strike.net/newsentry/694279538276829775?l=english</link>
@@ -120,14 +128,6 @@
       <author>support@steampowered.com (Valve Corporation)</author>
       <guid isPermaLink="false">532126482488623353</guid>
       <pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Dead Hand</title>
-      <link>https://www.counter-strike.net/newsentry/518615049848225858?l=english</link>
-      <description><![CDATA[Today we're introducing the Dead Hand Collection, featuring 17 finishes from community contributors and 22 all-new gloves as rare special items. <br><br><div style="min-height: 1px; min-width: 1px;"></div><br><br><h3 class="_3TbsqSojZISxIQAjLdNVPr BB_Header3">Mutually Assured Distraction</h3>The Dead Hand collection features 22 all-new gloves guaranteed to add style to your highlight reel.<br><br><div style="min-height: 1px; min-width: 1px;"></div><br><br>Dying to get your hands in these mitts? You can purchase Dead Hand Collection items from Dead Hand Terminals, which are available now as a possible weekly drop.]]></description>
-      <author>support@steampowered.com (Valve Corporation)</author>
-      <guid isPermaLink="false">518615049848225858</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
